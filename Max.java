@@ -1,5 +1,3 @@
-package Programs;
-
 import java.util.Arrays;
 import java.util.Scanner;
 
@@ -23,7 +21,6 @@ public class Max {
         int result = max(arr);
         System.out.println(result);
 
-
     }
 
     public static int max(int[] arr) {
@@ -39,4 +36,3 @@ public class Max {
     }
 
 }
-

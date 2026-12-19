@@ -1,5 +1,3 @@
-package Programs;
-
 import java.util.Scanner;
 
 public class LinearSearch {
@@ -11,7 +9,7 @@ public class LinearSearch {
         int target = scan.nextInt();
         int result = linear(arr,target);
         if (result == -1 ){
-            System.out.println("Element no found in this array");
+            System.out.println("Element not found in this array");
         }
         else {
             System.out.println("Element found at the index :" + result);
@@ -45,7 +43,7 @@ public class HereYouTryAll {
         int target = scan.nextInt();
         int result = linear(arr,target);
         if (result == Integer.MAX_VALUE ){
-            System.out.println("Element no found in this array");
+            System.out.println("Element not found in this array");
         }
         else {
             System.out.println("Element found at the index :" + result);
@@ -65,4 +63,3 @@ public class HereYouTryAll {
 }
 
 */
-

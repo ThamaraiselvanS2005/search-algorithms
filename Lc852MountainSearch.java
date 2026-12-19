@@ -1,6 +1,3 @@
-package Programs;
-
-
 public class Lc852MountainSearch {
     public static void main(String[] args) {
         int[] arr = {1,2,24,45,100,88,54,21,10,3,0};

@@ -1,9 +1,6 @@
-package Programs;
 import java.util.Arrays;
 
 //34. Find First and Last Position of Element in Sorted Array
-
-
 
 public class FindFirstandLast {
     public static void main(String[] args) {
@@ -48,7 +45,6 @@ public class FindFirstandLast {
         return ans;
     }
 }
-
 
 //Input: nums = [5,7,7,8,8,10], target = 8
 //Output: [3,4]

@@ -1,5 +1,3 @@
-
-
 public class MaxWealth {
     public static void main(String[] args) {
 
@@ -31,7 +29,6 @@ public class MaxWealth {
 
     }
 
-
     /*
     leetcode
     class Solution {
@@ -55,7 +52,6 @@ public class MaxWealth {
 }
      */
 
-
 /* enhanced method
 class Solution {
 
@@ -73,6 +69,3 @@ class Solution {
     }
 }
  */
-
-
-

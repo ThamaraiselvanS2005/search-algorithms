@@ -1,5 +1,3 @@
-package Programs;
-
 import java.util.Arrays;
 
 public class Reverse{
@@ -12,7 +10,7 @@ public class Reverse{
         int end = arr.length-1;
         while(start < end)
         {
-            rev(arr,start,end);//normal swaping happen 
+            rev(arr,start,end);//normal swaping happen
             start++;
             end--;
         }
@@ -25,4 +23,3 @@ public class Reverse{
         arr[end] = temp;
     }
 }
-

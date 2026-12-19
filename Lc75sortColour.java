@@ -1,5 +1,3 @@
-
-
 //This code beats 100%
 import java.util.Arrays;
 
@@ -45,4 +43,3 @@ public static void sortColors(int[] nums) {
     }
 }
  */
-

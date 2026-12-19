@@ -1,8 +1,4 @@
-package Programs;
-
-
 import java.util.Scanner;
-
 
 public class Swap {
     public static void main (String args[]) {
@@ -25,12 +21,8 @@ public class Swap {
         num2 = num1 - num2;
         num1 = num1 - num2;
 
-
-
         System.out.println("after swap");
         System.out.println(num1 +","+ num2);
-
-
 
     }
 

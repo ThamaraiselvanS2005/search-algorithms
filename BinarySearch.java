@@ -1,4 +1,3 @@
-package Programs;
 import java.util.*;
 public class BinarySearch {
     public static void main(String args[]) {
@@ -6,7 +5,7 @@ public class BinarySearch {
         int key = 1;
         Arrays.sort(a);
         int result = search(a, key);
-        System.out.println("elment founde at index : " + result);
+        System.out.println("Found at index " + result);
 
     }
 
@@ -33,4 +32,3 @@ public class BinarySearch {
         return -1;
     }
 }
-
