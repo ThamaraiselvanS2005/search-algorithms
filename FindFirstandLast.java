@@ -19,7 +19,7 @@ public class FindFirstandLast {
         return ans;
     }
 
-    public static int search(int[] nums , int target,boolean what){
+    public static int search(int[] nums , int target,boolean findFirst){
         int ans = -1;
         int start = 0;
         int end = nums.length -1;
@@ -28,7 +28,7 @@ public class FindFirstandLast {
             int mid = start +(end-start)/2;
             if(nums[mid] == target){
                 ans = mid;
-                if(what){
+                if (findFirst){
                     end = mid-1;
                 }
                 else{

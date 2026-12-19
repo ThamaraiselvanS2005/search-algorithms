@@ -18,8 +18,14 @@ Run any example from the repository root with JDK 21, for instance `java LinearS
 
 The new staircase example replaces a blank exercise. It reports a row and column, or `[-1, -1]` for a miss. The duplicate copies in the old Programs folder were consolidated. Earlier revisions remain in Git history.
 
+## Why keep searching after a match?
+
+In `[1, 4, 4, 4, 8]`, a binary search can land on index 2 immediately. To find the first 4, remember 2 and continue left. To find the last 4, run the same search toward the right. The answer is `[1, 3]`.
+
+Try a target of 6. Neither search finds it and both indexes stay at −1.
+
 ## Automated checks
 
-Run `python3 check.py` with Python 3.9+ and JDK 21 on your PATH. The script compiles all Java sources in a temporary directory and compares selected console runs with expected results. GitHub Actions runs the same checks on pushes and pull requests.
+Run `python3 check.py` with Python 3.9+ and JDK 21 on your PATH. The script compiles all Java sources in a temporary directory and runs [boundary checks](tests/BoundaryChecks.java) with assertions enabled and compares selected console runs with expected results. GitHub Actions runs the same checks on pushes and pull requests.
 
 The later revisions, documentation and checks were prepared with AI assistance.
